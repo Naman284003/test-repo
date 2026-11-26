@@ -1,0 +1,5 @@
+i am a fix file which will be used to fix the bug
+one more bug detedcted
+one more bug detected and fixed
+hello
+world
