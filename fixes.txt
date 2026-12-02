@@ -5,3 +5,4 @@ hello
 world 
 
 another fix message for the pink mode
+another fic message for purple mode
